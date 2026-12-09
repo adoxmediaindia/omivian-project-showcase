@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Sora', 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  --color-navy-950: #050914;
+  --color-navy-900: #081022;
+  --color-navy-850: #0b152d;
+  --color-navy-800: #101d3b;
+}
+
+:root {
+  color-scheme: dark;
+  --bg-primary: #050914;
+  --bg-secondary: #081022;
+  --bg-card: rgba(13, 23, 48, 0.72);
+  --border-subtle: rgba(56, 189, 248, 0.14);
+  --glow-blue: rgba(37, 99, 235, 0.35);
+  --glow-cyan: rgba(6, 182, 212, 0.3);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #050914;
+  color: #f1f5f9;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #050914;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-code {
+  font-family: var(--font-mono);
+}
+
+/* Subtle architectural grid background */
+.bg-tech-grid {
+  background-image:
+    linear-gradient(to right, rgba(56, 189, 248, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(56, 189, 248, 0.05) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Tasteful glassmorphism panel */
+.glass-panel {
+  background: linear-gradient(145deg, rgba(14, 24, 52, 0.82), rgba(7, 13, 30, 0.78));
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(56, 189, 248, 0.15);
+}
+
+.glass-panel-hover {
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.glass-panel-hover:hover {
+  border-color: rgba(34, 211, 238, 0.42);
+  box-shadow: 0 20px 45px -18px rgba(6, 182, 212, 0.25), 0 0 30px -12px rgba(37, 99, 235, 0.35);
+}
+
+/* Gradient text utility */
+.text-gradient-electric {
+  background: linear-gradient(110deg, #60a5fa 0%, #22d3ee 48%, #818cf8 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 9px;
+}
+::-webkit-scrollbar-track {
+  background: #050914;
+}
+::-webkit-scrollbar-thumb {
+  background: #17254a;
+  border-radius: 9999px;
+  border: 2px solid #050914;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #2563eb;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
