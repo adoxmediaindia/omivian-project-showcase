@@ -17,7 +17,6 @@ import { PROJECTS, PROJECT_CATEGORIES } from '../data/projects'
 import { ProjectCategory, ProjectItem } from '../types/project'
 import { ProjectCard } from './ProjectCard'
 import { ProjectDetailsModal } from './ProjectDetailsModal'
-import { ShowcaseFooter } from './ShowcaseFooter'
 
 export function ProjectShowcasePage() {
   const [selectedCategory, setSelectedCategory] = useState<ProjectCategory>('All Projects')
@@ -394,9 +393,6 @@ export function ProjectShowcasePage() {
         project={activeProject}
         onClose={() => setActiveProject(null)}
       />
-
-      {/* 7. Footer */}
-      <ShowcaseFooter onScrollToSection={scrollToSection} />
     </div>
   )
 }
