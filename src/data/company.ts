@@ -52,8 +52,8 @@ export const COMPANY_INFO = {
 
 export const VERIFIED_METRICS = [
   {
-    value: 18,
-    suffix: '+',
+    value: 11,
+    suffix: '',
     label: 'Projects & Prototypes',
     detail: 'Verified software systems, web platforms & AI concepts in our showcase',
   },
@@ -288,12 +288,7 @@ export const INDUSTRIES: IndustryItem[] = [
     solution:
       'Modern institutional websites, event portals, student job discovery platforms, and mentor-learner matching systems.',
     capabilities: ['Institutional Websites', 'Student Placement Portals', 'Event & Mentorship Hubs'],
-    relatedProjectSlugs: [
-      'sardar-patel-super-30',
-      'amity-conference',
-      'college-student-job-portal',
-      'mentor-connect',
-    ],
+    relatedProjectSlugs: [],
     iconName: 'GraduationCap',
   },
   {
@@ -370,7 +365,7 @@ export const INDUSTRIES: IndustryItem[] = [
     solution:
       'AI-assisted informational platforms, smart routing tools, webhook CRMs, and automated client onboarding workflows.',
     capabilities: ['CRM & Pipeline Automation', 'AI Knowledge Assistants', 'Smart Routing Tools'],
-    relatedProjectSlugs: ['ai-legal-suggestion-app', 'devito-smartroute', 'omivian-crm'],
+    relatedProjectSlugs: ['omivian-crm'],
     iconName: 'Briefcase',
   },
 ]
