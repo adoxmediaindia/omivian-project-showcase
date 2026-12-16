@@ -17,6 +17,7 @@ import { PROJECTS, PROJECT_CATEGORIES } from '../data/projects'
 import { ProjectCategory, ProjectItem } from '../types/project'
 import { ProjectCard } from './ProjectCard'
 import { ProjectDetailsModal } from './ProjectDetailsModal'
+import { ShowcaseFooter } from './ShowcaseFooter'
 
 export function ProjectShowcasePage() {
   const [selectedCategory, setSelectedCategory] = useState<ProjectCategory>('All Projects')
@@ -56,6 +57,10 @@ export function ProjectShowcasePage() {
   }, [selectedCategory, searchQuery])
 
   const scrollToSection = (sectionId: string) => {
+    if (sectionId === 'home') {
+      window.scrollTo({ top: 0, behavior: 'smooth' })
+      return
+    }
     const el = document.getElementById(sectionId)
     if (el) {
       el.scrollIntoView({ behavior: 'smooth', block: 'start' })
@@ -107,7 +112,7 @@ export function ProjectShowcasePage() {
 
       <main>
         {/* 2. Hero Section */}
-        <section className="relative overflow-hidden pt-14 pb-14 sm:pt-20 sm:pb-18">
+        <section id="home" className="relative overflow-hidden pt-14 pb-14 sm:pt-20 sm:pb-18">
           <div className="bg-tech-grid pointer-events-none absolute inset-0 opacity-45" />
           <div className="pointer-events-none absolute -top-24 left-1/3 h-80 w-80 -translate-x-1/2 rounded-full bg-blue-600/20 blur-[120px]" />
           <div className="pointer-events-none absolute top-12 right-1/4 h-72 w-72 rounded-full bg-cyan-500/15 blur-[110px]" />
@@ -144,6 +149,7 @@ export function ProjectShowcasePage() {
 
             {/* Verified Project & Category Summary (No fake stats) */}
             <motion.div
+              id="about"
               initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.45, delay: 0.18 }}
@@ -388,6 +394,9 @@ export function ProjectShowcasePage() {
         project={activeProject}
         onClose={() => setActiveProject(null)}
       />
+
+      {/* 7. Footer */}
+      <ShowcaseFooter onScrollToSection={scrollToSection} />
     </div>
   )
 }
