@@ -15,6 +15,7 @@ import {
   Sparkles,
   Truck,
   Users,
+  UtensilsCrossed,
 } from 'lucide-react'
 import { ProjectItem } from '../../types/project'
 
@@ -42,6 +43,7 @@ const THEME_ICONS = {
   leadflow: Bot,
   logistics: Truck,
   craft: PackageCheck,
+  meal: UtensilsCrossed,
 }
 
 export function ProjectPreviewArtwork({ project, compact = false }: ProjectPreviewArtworkProps) {

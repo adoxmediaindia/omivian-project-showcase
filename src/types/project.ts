@@ -34,6 +34,7 @@ export type PreviewTheme =
   | 'leadflow'
   | 'logistics'
   | 'craft'
+  | 'meal'
 
 export interface ProjectItem {
   id: string

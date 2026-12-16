@@ -81,7 +81,7 @@ export const PROJECTS: ProjectItem[] = [
     tagline: 'Digital Service Platform for RO Water Purifier Businesses',
     primaryCategory: 'Websites',
     categories: ['Websites', 'Business Solutions'],
-    status: 'Active Prototype',
+    status: 'Live Deployment',
     featured: true,
     shortDescription:
       'A modern Next.js business platform built for RO water purifier services and home solution providers to showcase offerings and connect customers quickly.',
@@ -116,9 +116,8 @@ export const PROJECTS: ProjectItem[] = [
       'Reduces phone back-and-forth by presenting service options upfront',
       'Captures mobile-first residential inquiries effortlessly',
     ],
-    verifiedImpact:
-      'Verified Next.js + TypeScript commercial web prototype documented in Omivian engineering showcase.',
-    liveDemoLabel: 'Demo Coming Soon',
+    verifiedImpact: 'Live deployment verified at home-spark.vercel.app.',
+    liveDemoUrl: 'https://home-spark.vercel.app/',
     previewTheme: 'water',
     accentFrom: '#0ea5e9',
     accentTo: '#22d3ee',
@@ -136,7 +135,7 @@ export const PROJECTS: ProjectItem[] = [
     tagline: 'End-to-End Medicine Order, Packing & Delivery Operations App',
     primaryCategory: 'Mobile Applications',
     categories: ['Mobile Applications', 'Business Solutions'],
-    status: 'Private Client System',
+    status: 'Live Deployment',
     featured: true,
     shortDescription:
       'A cross-platform React Native & Expo mobile workflow system streamlining pharmacy order intake, billing, packing, delivery assignment, and live delivery status.',
@@ -175,8 +174,8 @@ export const PROJECTS: ProjectItem[] = [
       'Gives managers instant status tracking without calling staff for updates',
     ],
     verifiedImpact:
-      'Verified healthcare operations workflow system built for real multi-role pharmacy coordination.',
-    liveDemoLabel: 'Private Project',
+      'Live web application verified at pharmacy-management-web-omega.vercel.app/login.',
+    liveDemoUrl: 'https://pharmacy-management-web-omega.vercel.app/login',
     previewTheme: 'pharmacy',
     accentFrom: '#10b981',
     accentTo: '#06b6d4',
@@ -366,7 +365,7 @@ export const PROJECTS: ProjectItem[] = [
     tagline: 'AI-Powered Insurance Denial Appeal Generation Concept',
     primaryCategory: 'SaaS Products',
     categories: ['SaaS Products', 'AI & Automation'],
-    status: 'Prototype / Planned Architecture',
+    status: 'Live Deployment',
     shortDescription:
       'An AI-assisted SaaS prototype designed to help users and healthcare teams structure clear insurance denial appeal documents.',
     overview:
@@ -402,8 +401,8 @@ export const PROJECTS: ProjectItem[] = [
       'Demonstrates clear SaaS monetization and cloud security architecture',
     ],
     verifiedImpact:
-      'Clearly labeled AI SaaS concept & prototype; planned Supabase/PostgreSQL/AWS S3/Stripe integrations are architectural roadmap items, not live production claims.',
-    liveDemoLabel: 'Demo Coming Soon',
+      'Live deployment verified at claim-appeal-pro-zeta.vercel.app.',
+    liveDemoUrl: 'https://claim-appeal-pro-zeta.vercel.app/',
     previewTheme: 'insurance',
     accentFrom: '#3b82f6',
     accentTo: '#818cf8',
@@ -631,6 +630,112 @@ export const PROJECTS: ProjectItem[] = [
       { label: 'Status', value: 'Live on Vercel' },
       { label: 'Architecture', value: 'Client + Server' },
       { label: 'Domain', value: 'Artisan Commerce' },
+    ],
+  },
+  {
+    id: 'project-19',
+    slug: 'mise-meal-planner',
+    code: 'PRJ-19',
+    name: 'MISE Meal Planner',
+    tagline: 'Weekly Meal Planner, Smart Grocery Lists & AI Recipes',
+    primaryCategory: 'Web Applications',
+    categories: ['Web Applications', 'AI & Automation', 'SaaS Products'],
+    status: 'Live Deployment',
+    shortDescription:
+      'An AI-assisted weekly meal planning and food-prep web application (Meltto) that builds personalized meal plans, recipe ideas, and consolidated supermarket shopping lists.',
+    overview:
+      'MISE Meal Planner (live as Meltto) is a consumer SaaS web application designed to streamline weekly meal planning, recipe discovery, and grocery shopping into one unified workflow.',
+    whyDeveloped:
+      'Busy individuals and households waste time and food every week deciding what to cook and manually translating scattered recipes into supermarket shopping lists.',
+    problemStatement:
+      'Disjointed recipe bookmarks and ad-hoc meal decisions lead to repetitive menus, forgotten ingredients, and disorganized grocery trips.',
+    solution:
+      'A responsive React & Vite web application combining personalized weekly meal plans, AI-assisted recipe ideas, and an automatically consolidated smart grocery list.',
+    objectives: [
+      'Simplify weekly meal scheduling and meal prep planning in one interface.',
+      'Generate tailored recipe ideas aligned with user preferences.',
+      'Consolidate recipe ingredients into a single organized supermarket shopping list.',
+    ],
+    targetUsers: [
+      'Busy professionals and families planning weekly home meals',
+      'Meal-prep and fitness-oriented cooks organizing weekly groceries',
+      'Home cooks looking for quick AI recipe inspiration',
+    ],
+    features: [
+      'Personalized Weekly Meal Planner',
+      'AI-Assisted Recipe Discovery & Ideas',
+      'Consolidated Smart Grocery Shopping Lists',
+      'Meal Prep & Food Prep Organization',
+      'Responsive Web Application Interface',
+    ],
+    techStack: ['React', 'Vite', 'TypeScript', 'Tailwind CSS', 'AI Recipes'],
+    businessBenefits: [
+      'Reduces weekly food planning time and grocery overspending',
+      'Drives repeat weekly user engagement around meal prep routines',
+      'Demonstrates practical AI personalization in consumer SaaS',
+    ],
+    verifiedImpact: 'Live deployment verified at mise-meal-planner-pi.vercel.app.',
+    liveDemoUrl: 'https://mise-meal-planner-pi.vercel.app/',
+    previewTheme: 'meal',
+    accentFrom: '#0ea5e9',
+    accentTo: '#10b981',
+    previewMetrics: [
+      { label: 'Status', value: 'Live on Vercel' },
+      { label: 'Core', value: 'Meal + Grocery' },
+      { label: 'AI', value: 'Recipe Ideas' },
+    ],
+  },
+  {
+    id: 'project-20',
+    slug: 'petsymptom-ai',
+    code: 'PRJ-20',
+    name: 'Petsymptom AI',
+    tagline: 'AI-Powered Pet Symptom Guidance & Urgency Assessment SaaS',
+    primaryCategory: 'AI & Automation',
+    categories: ['AI & Automation', 'SaaS Products', 'Web Applications'],
+    status: 'Live Deployment',
+    shortDescription:
+      'An AI-powered pet symptom guidance SaaS platform helping pet parents organize symptoms, analyze pet photos, categorize urgency levels, and prepare veterinary questions.',
+    overview:
+      'Petsymptom AI is a live Next.js SaaS platform focused on pet symptom guidance. It helps pet parents document observed symptoms, analyze pet photos, understand urgency categories, and generate structured questions to ask their veterinarian—while maintaining professional veterinary care as the final authority.',
+    whyDeveloped:
+      'Pet parents often struggle to judge how urgent mild or sudden pet symptoms are and arrive at vet appointments without organized symptom histories.',
+    problemStatement:
+      'Unstructured internet searches create anxiety for pet owners and lack vet-consultation-focused urgency guidance or clear follow-up questions.',
+    solution:
+      'A Next.js AI SaaS platform with structured symptom intake, photo analysis, urgency level categorization, zero-clinical-claim guardrails, and vet-ready summary questions.',
+    objectives: [
+      'Help pet parents organize symptoms and observations clearly before vet visits.',
+      'Categorize urgency levels with transparent non-diagnostic guidance.',
+      'Provide actionable questions pet owners can bring directly to their veterinarian.',
+    ],
+    targetUsers: [
+      'Dog and cat owners evaluating non-emergency pet symptoms',
+      'First-time pet parents preparing for veterinary consultations',
+      'Pet care communities seeking responsible AI guidance tools',
+    ],
+    features: [
+      'Structured Pet Symptom & Observation Intake',
+      'AI Photo & Symptom Guidance Summaries',
+      'Urgency Level Categorization',
+      'Vet-Consultation Questions Generator',
+      'Zero-Clinical-Claims Responsible Guardrails',
+    ],
+    techStack: ['Next.js', 'TypeScript', 'React', 'Tailwind CSS', 'OpenAI API'],
+    businessBenefits: [
+      'Improves pet owner preparedness and clarity ahead of veterinary visits',
+      'Demonstrates responsible AI UX with clear non-diagnostic guardrails',
+      'Delivers a live, conversion-ready SaaS product architecture',
+    ],
+    verifiedImpact: 'Live deployment verified at petsymptom-ai.vercel.app.',
+    liveDemoUrl: 'https://petsymptom-ai.vercel.app/',
+    previewTheme: 'petai',
+    accentFrom: '#06b6d4',
+    accentTo: '#8b5cf6',
+    previewMetrics: [
+      { label: 'Status', value: 'Live on Vercel' },
+      { label: 'Focus', value: 'Symptom Guidance' },
+      { label: 'Framework', value: 'Next.js + AI' },
     ],
   },
 ]
