@@ -15,6 +15,7 @@ import { useMemo, useState } from 'react'
 import { COMPANY_INFO } from '../data/company'
 import { PROJECTS, PROJECT_CATEGORIES } from '../data/projects'
 import { ProjectCategory, ProjectItem } from '../types/project'
+import { CompanyCredentialsSection } from './CompanyCredentialsSection'
 import { ProjectCard } from './ProjectCard'
 import { ProjectDetailsModal } from './ProjectDetailsModal'
 
@@ -386,6 +387,9 @@ export function ProjectShowcasePage() {
             </div>
           </div>
         </section>
+
+        {/* 7. Company Credentials & Business Information */}
+        <CompanyCredentialsSection />
       </main>
 
       {/* 5. Inline Project Details Modal (Same Page) */}
