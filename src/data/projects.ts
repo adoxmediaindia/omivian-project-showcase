@@ -413,61 +413,6 @@ export const PROJECTS: ProjectItem[] = [
     ],
   },
   {
-    id: 'project-10',
-    slug: 'petbody-ai',
-    code: 'PRJ-10',
-    name: 'Petbody AI',
-    tagline: 'AI Vision & WSAVA 9-Point Pet Body Condition Assessment',
-    primaryCategory: 'AI & Automation',
-    categories: ['AI & Automation', 'SaaS Products', 'Web Applications'],
-    status: 'Active Prototype',
-    featured: true,
-    shortDescription:
-      'An AI-powered body and wellness assessment platform for dogs and cats integrating AI Vision and a WSAVA 9-Point Body Condition Scoring Engine.',
-    overview:
-      'Petbody AI is a flagship AI product prototype combining pet profile management, AI vision analysis, and a structured WSAVA 9-Point Body Condition Scoring Engine to help pet owners evaluate their dog or cat’s physical condition and non-emergency wellness needs.',
-    whyDeveloped:
-      'Pet owners frequently lack accessible, structured tools to assess whether their dog or cat is underweight, ideal, or overweight between veterinary checkups.',
-    problemStatement:
-      'Without clear body condition references, pet owners misjudge portion sizes, miss gradual weight shifts, or feel anxious about non-emergency nutrition and care questions.',
-    solution:
-      'An intelligent Next.js & OpenAI Vision platform that pairs structured pet profiles (species, age, dietary preferences) with a WSAVA 9-Point Body Condition Scoring Engine and contextual wellness guidance.',
-    objectives: [
-      'Operationalize the WSAVA 9-Point Body Condition Scoring framework into an accessible digital tool.',
-      'Combine visual pet assessment with species- and age-aware prompt engineering.',
-      'Empower pet owners with clearer pre-vet wellness insights and dietary awareness.',
-    ],
-    targetUsers: [
-      'Dog and cat owners monitoring pet weight and nutrition',
-      'Veterinary wellness educators and pet nutrition startups',
-      'Pet care platforms adding AI-assisted triage tools',
-    ],
-    features: [
-      'AI Vision Integration for Pet Assessment',
-      'WSAVA 9-Point Body Condition Scoring Engine',
-      'Pet Profile Management (Species, Age, Diet)',
-      'Structured Prompt Engineering for Veterinary Context',
-      'Non-Emergency Pet Wellness Guidance',
-    ],
-    techStack: ['Next.js', 'TypeScript', 'React', 'Tailwind CSS', 'OpenAI Vision API'],
-    businessBenefits: [
-      'Demonstrates applied computer vision & structured LLM outputs in pet tech',
-      'Creates high engagement for pet care brands and digital wellness platforms',
-      'Supports pet parents with structured, repeatable wellness tracking',
-    ],
-    verifiedImpact:
-      'Flagship AI product prototype verified in Omivian & founder engineering case studies.',
-    liveDemoLabel: 'Demo Coming Soon',
-    previewTheme: 'petai',
-    accentFrom: '#06b6d4',
-    accentTo: '#3b82f6',
-    previewMetrics: [
-      { label: 'Engine', value: 'WSAVA 9-Point' },
-      { label: 'AI Model', value: 'OpenAI Vision' },
-      { label: 'Stage', value: 'Active Prototype' },
-    ],
-  },
-  {
     id: 'project-16',
     slug: 'leadflow-crm',
     code: 'PRJ-16',

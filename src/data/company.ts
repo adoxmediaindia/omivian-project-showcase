@@ -277,7 +277,7 @@ export const INDUSTRIES: IndustryItem[] = [
     solution:
       'Role-based pharmacy workflow apps, batch/packing verification, delivery monitoring, and digital healthcare portals.',
     capabilities: ['Role-Based Order Pipelines', 'Delivery Tracking', 'Patient Service Portals'],
-    relatedProjectSlugs: ['pharmacy-management', 'petbody-ai'],
+    relatedProjectSlugs: ['pharmacy-management'],
     iconName: 'HeartPulse',
   },
   {
@@ -354,7 +354,7 @@ export const INDUSTRIES: IndustryItem[] = [
     solution:
       'Modular SaaS architectures, AI product prototypes, and automated CRM/WhatsApp pipelines built for rapid iteration.',
     capabilities: ['Rapid SaaS MVPs', 'AI Product Prototyping', 'Automated Lead Pipelines'],
-    relatedProjectSlugs: ['omivian-crm', 'petbody-ai', 'leadflow-crm'],
+    relatedProjectSlugs: ['omivian-crm', 'leadflow-crm'],
     iconName: 'Rocket',
   },
   {
